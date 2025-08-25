@@ -1,0 +1,5 @@
+student details
+name: deekshitha
+class: Bsc AI
+college: Aditya Degree college for women
+roll no: 10
